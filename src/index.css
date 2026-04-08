@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,54 +6,54 @@
 
 @layer base {
   :root {
-    --background: 0 0% 5%;
-    --foreground: 40 20% 92%;
+    --background: 30 15% 97%;
+    --foreground: 30 10% 12%;
 
-    --card: 0 0% 8%;
-    --card-foreground: 40 20% 92%;
+    --card: 0 0% 100%;
+    --card-foreground: 30 10% 12%;
 
-    --popover: 0 0% 8%;
-    --popover-foreground: 40 20% 92%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 10% 12%;
 
-    --primary: 43 72% 55%;
-    --primary-foreground: 0 0% 5%;
+    --primary: 38 80% 50%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 340 30% 55%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 340 45% 62%;
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 0 0% 12%;
-    --muted-foreground: 40 10% 55%;
+    --muted: 30 15% 92%;
+    --muted-foreground: 30 8% 45%;
 
-    --accent: 340 40% 65%;
-    --accent-foreground: 0 0% 98%;
+    --accent: 340 50% 60%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 40 15% 18%;
-    --input: 0 0% 15%;
-    --ring: 43 72% 55%;
+    --border: 30 15% 88%;
+    --input: 30 15% 90%;
+    --ring: 38 80% 50%;
 
     --radius: 0.75rem;
 
-    --gold: 43 72% 55%;
-    --gold-light: 43 80% 70%;
-    --gold-dark: 43 60% 40%;
-    --blush: 340 40% 65%;
-    --blush-light: 340 50% 80%;
+    --gold: 38 80% 50%;
+    --gold-light: 40 85% 65%;
+    --gold-dark: 36 70% 38%;
+    --blush: 340 50% 72%;
+    --blush-light: 340 60% 88%;
     --surface-glass: 0 0% 100%;
 
-    --font-display: 'Playfair Display', Georgia, serif;
-    --font-body: 'DM Sans', system-ui, sans-serif;
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Outfit', system-ui, sans-serif;
 
-    --sidebar-background: 0 0% 8%;
-    --sidebar-foreground: 40 20% 92%;
-    --sidebar-primary: 43 72% 55%;
-    --sidebar-primary-foreground: 0 0% 5%;
-    --sidebar-accent: 0 0% 12%;
-    --sidebar-accent-foreground: 40 20% 92%;
-    --sidebar-border: 40 15% 18%;
-    --sidebar-ring: 43 72% 55%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 30 10% 12%;
+    --sidebar-primary: 38 80% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 15% 95%;
+    --sidebar-accent-foreground: 30 10% 12%;
+    --sidebar-border: 30 15% 88%;
+    --sidebar-ring: 38 80% 50%;
   }
 }
 
@@ -78,27 +78,27 @@
 
 @layer components {
   .glass-card {
-    @apply bg-card/40 backdrop-blur-xl border border-border/50 rounded-2xl;
-    box-shadow: 0 8px 32px hsl(0 0% 0% / 0.4), inset 0 1px 0 hsl(var(--surface-glass) / 0.05);
+    @apply bg-card/80 backdrop-blur-xl border border-border/60 rounded-2xl;
+    box-shadow: 0 4px 24px hsl(30 10% 12% / 0.06), inset 0 1px 0 hsl(var(--surface-glass) / 0.6);
   }
 
   .gold-gradient {
-    background: linear-gradient(135deg, hsl(var(--gold-dark)), hsl(var(--gold)), hsl(var(--gold-light)));
+    background: linear-gradient(135deg, hsl(var(--gold)), hsl(var(--gold-light)));
   }
 
   .gold-text {
-    background: linear-gradient(135deg, hsl(var(--gold)), hsl(var(--gold-light)));
+    background: linear-gradient(135deg, hsl(var(--gold-dark)), hsl(var(--gold)));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .blush-glow {
-    box-shadow: 0 0 40px hsl(var(--blush) / 0.3), 0 0 80px hsl(var(--blush) / 0.1);
+    box-shadow: 0 0 40px hsl(var(--blush) / 0.2), 0 0 80px hsl(var(--blush) / 0.08);
   }
 
   .gold-glow {
-    box-shadow: 0 0 30px hsl(var(--gold) / 0.3), 0 0 60px hsl(var(--gold) / 0.1);
+    box-shadow: 0 4px 20px hsl(var(--gold) / 0.25), 0 0 40px hsl(var(--gold) / 0.08);
   }
 
   .fade-up {
@@ -116,7 +116,7 @@
     background: linear-gradient(
       110deg,
       transparent 25%,
-      hsl(var(--gold) / 0.1) 37%,
+      hsl(var(--gold) / 0.08) 37%,
       transparent 63%
     );
     background-size: 200% 100%;
